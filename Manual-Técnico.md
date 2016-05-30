@@ -12,7 +12,7 @@ La principal funcionalidad de crear una nueva nota se describe a continuación:
 1. El usuario hace click sobre el botón para agregar una nueva nota, o sacudiendo el móvil.
 1. El usuario llena el titulo y el contenido de la nota
 1. Se crea la nota nueva y aparece en la pantalla principal de la aplicación.
-1. Arquitectura de componentes: A continuación se presentan los componentes de la aplicación con sus respectiva descripción.
+Arquitectura de componentes: A continuación se presentan los componentes de la aplicación con sus respectiva descripción.
 * AboutActivity: Es la actividad que se lanza para mostrar la información de la aplicación.
 * CreateNoteActivity: Es la actividad que se lanza para llenar los datos de la nueva nota.
 * EditNoteActivity: Es la actividad que se lanza para modificar los datos de una nota creada.
@@ -36,4 +36,4 @@ La principal funcionalidad de crear una nueva nota se describe a continuación:
 * NotesClient: Es la clase que se encarga de la comunicación con el servidor para  descargar y subir notas. 
 * NotesClientUtil: Es la clase que se encarga de las validaciones con el servidor.
 * NoteUtil: Es la clase que se encarga de las validación de la sintaxis de los datos introducidos.
-1. Elementos externos: No tiene.
+Elementos externos: No tiene.
