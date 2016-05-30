@@ -11,15 +11,15 @@ La aplicación cuenta con las siguientes funcionalidades y módulos:
 * Funcionalidad para agregar notas al sacudir el móvil.
 
 La principal funcionalidad de crear una nueva nota se describe a continuación:
-* El usuario debe iniciar la aplicación y le aparecerá la pagina para configurar el servidor
+* El usuario debe iniciar la aplicación y le aparecerá la pagina para configurar el servidor.
 * El usuario hace click sobre el botón para agregar una nueva nota, o sacudiendo el móvil.
-* El usuario llena el titulo y el contenido de la nota
+* El usuario llena el titulo y el contenido de la nota.
 * Se crea la nota nueva y aparece en la pantalla principal de la aplicación.
 
 
 ##### Arquitectura de componentes: 
 A continuación se presentan los componentes de la aplicación con sus respectiva descripción.
-
+![Diagrama de componentes](https://github.com/gulostale/CloudPad-V2/blob/master/screens/Diagrama.png)
 * AboutActivity: Es la actividad que se lanza para mostrar la información de la aplicación.
 * CreateNoteActivity: Es la actividad que se lanza para llenar los datos de la nueva nota.
 * EditNoteActivity: Es la actividad que se lanza para modificar los datos de una nota creada.
