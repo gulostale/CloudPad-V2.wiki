@@ -1,7 +1,7 @@
 # Manual técnico del la aplicación:
 
 
-## Arquitectura funcional de la aplicación.
+## Arquitectura funcional de la aplicación:
 La aplicación cuenta con las siguientes funcionalidades y módulos:
 * Modulo para agregar notas.
 * Modulo para editar notas.
@@ -9,7 +9,7 @@ La aplicación cuenta con las siguientes funcionalidades y módulos:
 * Modulo para compartir notas creadas.
 * Modulo para almacenar las notas en una base de datos.
 
-La principal funcionalidad de crear una nueva nota se describe a continuación:
+La principal funcionalidad de crear una nueva nota y compartirla se describe a continuación:
 * El usuario debe iniciar la aplicación y le aparecerá la pagina para configurar el servidor.
 * El usuario hace click sobre el botón para agregar una nueva nota, o sacudiendo el móvil.
 * El usuario llena el titulo y el contenido de la nota.
