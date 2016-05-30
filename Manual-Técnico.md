@@ -20,7 +20,7 @@ La principal funcionalidad de crear una nueva nota se describe a continuación:
 
 
 ## Arquitectura de componentes: 
-A continuación se presentan los componentes de la aplicación con sus respectiva descripción.
+A continuación se presenta el diagrama de componentes de la aplicación y la descripción de estos.
 ![Diagrama de componentes](https://github.com/gulostale/CloudPad-V2/blob/master/screens/Diagrama.png)
 * AboutActivity: Es la actividad que se lanza para mostrar la información de la aplicación.
 * CreateNoteActivity: Es la actividad que se lanza para llenar los datos de la nueva nota.
