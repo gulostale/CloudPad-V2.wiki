@@ -25,4 +25,10 @@ Puedes crear tu propio servidor y registrarlo o usar que ya te hayan compartido.
 
 Para registrar un nuevo servidor puedes simplemente anexa la dirección del servidor compatible con el formato ___index.php/apps/notes/___ Si no conoces ninguno lo mas facil es que uses el recomendado: [My Owndrive](https://my.owndrive.com/)
 
-Si ya tienes un servidor o compartes uno con alguien registralo en el espacio de servidor dela aplicacion
+Si ya tienes un servidor o compartes uno con alguien registralo en el espacio de servidor de la aplicación
+y colocar el usuario y contraseña que te asignaron en el servidor.
+
+Un usuario y contraseña pueden ser usados por mas de una persona, de esta forma las notas estarán compartidas entre todos los usuarios del servidor.
+
+## Interfaz
+
