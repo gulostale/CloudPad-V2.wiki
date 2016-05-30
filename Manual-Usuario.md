@@ -12,4 +12,4 @@
 
 Puedes crear tu propio servidor y registrarlo o usar que ya te hayan compartido.
 
-Para registrar un nuevo servidor puedes simplemente anexa la dirección del servidor compatible con el formato ___index.php/apps/notes/___ Si no conoces ninguno lo mas facil es que uses el recomendado: [My Owndrive](https//:my.owndrive.com)
+Para registrar un nuevo servidor puedes simplemente anexa la dirección del servidor compatible con el formato ___index.php/apps/notes/___ Si no conoces ninguno lo mas facil es que uses el recomendado: [My Owndrive](http//:www.my.owndrive.com)
