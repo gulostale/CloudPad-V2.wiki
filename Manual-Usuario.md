@@ -35,3 +35,13 @@ Un usuario y contraseña pueden ser usados por mas de una persona, de esta forma
 Después de acceder al servidor la aplicación nos mostrará una pantalla en blanco con la opción de agregar una nueva nota en la esquina inferior derecha, en la sección superior visualizamos las opciones de buscar, configuración e info.
 
 ![Blanco](https://github.com/gulostale/CloudPad-V2/blob/master/screens/Screenshot_2016-05-30-14-25-25.png)
+
+Lo primero que haremos sera crear nuestra primera nota, pulsando el boton con el simbolo +
+nos desplegara una nueva pantalla donde podremos escribir la nota.
+
+La primera linea sera el titulo de nuestra nota cuando se listen en la pantalla principal
+
+Tendremos a nuestra disposición los siguientes comandos cuando creemos o editemos la nota:
+
+![nota2](https://github.com/gulostale/CloudPad-V2/blob/master/screens/Screenshot_2016-05-30-14-53-08.png)
+![nota1](https://github.com/gulostale/CloudPad-V2/blob/master/screens/Screenshot_2016-05-30-14-52-57.png)
