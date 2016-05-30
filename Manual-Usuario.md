@@ -6,6 +6,17 @@
 * Instalar la app, recuerda darle permisos de uso de aplicaciones de terceros a tu dispositivo
 * Ejecutar la aplicación.
 
+##  Iniciar sesión:
+
+* Dirección de servidor _detalles en configuracion_
+* Usuario
+* Contraseña
+
+![Login](https://www.dropbox.com/s/qwqsccdq87xy22g/Screenshot_2016-05-30-13-27-34.png?dl=0)
+
+Para iniciar sesión y usar la app, requerimos un servidor en linea asi como la clave y contraseña del mismo caso contrario tendremos que crear uno o que alguien nos comparta uno.
+
+
 ## Configuración:
 
 ### Registrar servidor.
@@ -13,3 +24,5 @@
 Puedes crear tu propio servidor y registrarlo o usar que ya te hayan compartido.
 
 Para registrar un nuevo servidor puedes simplemente anexa la dirección del servidor compatible con el formato ___index.php/apps/notes/___ Si no conoces ninguno lo mas facil es que uses el recomendado: [My Owndrive](https://my.owndrive.com/)
+
+Si ya tienes un servidor o compartes uno con alguien registralo en el espacio de servidor dela aplicacion
