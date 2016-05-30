@@ -1,7 +1,7 @@
-### Manual técnico del la aplicación:
+# Manual técnico del la aplicación:
 
 
-##### Arquitectura funcional de la aplicación.
+### Arquitectura funcional de la aplicación.
 La aplicación cuenta con las siguientes funcionalidades y módulos:
 * Modulo para agregar notas.
 * Modulo para editar notas.
@@ -17,7 +17,7 @@ La principal funcionalidad de crear una nueva nota se describe a continuación:
 * Se crea la nota nueva y aparece en la pantalla principal de la aplicación.
 
 
-##### Arquitectura de componentes: 
+### Arquitectura de componentes: 
 A continuación se presentan los componentes de la aplicación con sus respectiva descripción.
 ![Diagrama de componentes](https://github.com/gulostale/CloudPad-V2/blob/master/screens/Diagrama.png)
 * AboutActivity: Es la actividad que se lanza para mostrar la información de la aplicación.
@@ -45,5 +45,5 @@ A continuación se presentan los componentes de la aplicación con sus respectiv
 * NoteUtil: Es la clase que se encarga de las validación de la sintaxis de los datos introducidos.
 
 
-##### Elementos externos: 
+### Elementos externos: 
 No tiene.
