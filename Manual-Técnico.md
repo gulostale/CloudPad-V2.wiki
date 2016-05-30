@@ -8,13 +8,25 @@ La aplicación cuenta con las siguientes funcionalidades y módulos:
 * Funcionalidad para almacenar las notas en una base de datos
 * Funcionalidad para agregar notas al sacudir el móvil  
 La principal funcionalidad de crear una nueva nota se describe a continuación:
-1.1 El usuario debe iniciar la aplicación y le aparecerá la pagina para configurar el servidor
-2.2 El usuario hace click sobre el botón para agregar una nueva nota, o sacudiendo el móvil.
-2.3 El usuario llena el titulo y el contenido de la nota
-2.4 Se crea la nota nueva y aparece en la pantalla principal de la aplicación.
-2. Arquitectura de componentes: A continuación se presentan los componentes de la aplicación con sus respectiva descripción.
+1. El usuario debe iniciar la aplicación y le aparecerá la pagina para configurar el servidor
+1. El usuario hace click sobre el botón para agregar una nueva nota, o sacudiendo el móvil.
+1. El usuario llena el titulo y el contenido de la nota
+1. Se crea la nota nueva y aparece en la pantalla principal de la aplicación.
+1. Arquitectura de componentes: A continuación se presentan los componentes de la aplicación con sus respectiva descripción.
 AboutActivity: Es la actividad que se lanza para mostrar la información de la aplicación.
 CreateNoteActivity: Es la actividad que se lanza para llenar los datos de la nueva nota.
 EditNoteActivity: Es la actividad que se lanza para modificar los datos de una nota creada.
-NoteAcivity:
-3. Elementos externos: No tiene.
+NoteAcivity: Es la actividad principal que realiza las funciones de una nota tales como editar y borrar.
+NotesListViewActivity: Es la actividad que muestra la lista de todas las notas creadas.
+SelectedSingleNoteActivity: Es la actividad que se lanza al mantener presionado una nota de la lista de notas.
+SettingsActivity: Es la actividad que se lanza para configurar el servidor en el cual se guardaran las notas.
+AboutFragmentContributingTab: Es la clase que llena la información de la vista de contribuciones.
+AboutFragmentCreditsTab: Es la clase que llena la información de la vista de créditos.
+AboutFragmentLicenseTab: Es la clase que llena la información de la vista de licencia.
+AllNotesWidget: Es la clase que muestra todas las notas de un widget.
+SingleNoteWidget: Es la clase que muestra una nota de un widget.
+DBStatus: Es la clase que contiene la variables del estado de la base de datos.
+Item: Es la interfaz que implementa la nota.
+ItemAdapter: Es el adaptador de las listas de Item.
+Note: Es la 
+1. Elementos externos: No tiene.
