@@ -13,20 +13,27 @@ La principal funcionalidad de crear una nueva nota se describe a continuación:
 1. El usuario llena el titulo y el contenido de la nota
 1. Se crea la nota nueva y aparece en la pantalla principal de la aplicación.
 1. Arquitectura de componentes: A continuación se presentan los componentes de la aplicación con sus respectiva descripción.
-AboutActivity: Es la actividad que se lanza para mostrar la información de la aplicación.
-CreateNoteActivity: Es la actividad que se lanza para llenar los datos de la nueva nota.
-EditNoteActivity: Es la actividad que se lanza para modificar los datos de una nota creada.
-NoteAcivity: Es la actividad principal que realiza las funciones de una nota tales como editar y borrar.
-NotesListViewActivity: Es la actividad que muestra la lista de todas las notas creadas.
-SelectedSingleNoteActivity: Es la actividad que se lanza al mantener presionado una nota de la lista de notas.
-SettingsActivity: Es la actividad que se lanza para configurar el servidor en el cual se guardaran las notas.
-AboutFragmentContributingTab: Es la clase que llena la información de la vista de contribuciones.
-AboutFragmentCreditsTab: Es la clase que llena la información de la vista de créditos.
-AboutFragmentLicenseTab: Es la clase que llena la información de la vista de licencia.
-AllNotesWidget: Es la clase que muestra todas las notas de un widget.
-SingleNoteWidget: Es la clase que muestra una nota de un widget.
-DBStatus: Es la clase que contiene la variables del estado de la base de datos.
-Item: Es la interfaz que implementa la nota.
-ItemAdapter: Es el adaptador de las listas de Item.
-Note: Es la 
+* AboutActivity: Es la actividad que se lanza para mostrar la información de la aplicación.
+* CreateNoteActivity: Es la actividad que se lanza para llenar los datos de la nueva nota.
+* EditNoteActivity: Es la actividad que se lanza para modificar los datos de una nota creada.
+* NoteAcivity: Es la actividad principal que realiza las funciones de una nota tales como editar y borrar.
+* NotesListViewActivity: Es la actividad que muestra la lista de todas las notas creadas.
+* SelectedSingleNoteActivity: Es la actividad que se lanza al mantener presionado una nota de la lista de notas.
+* SettingsActivity: Es la actividad que se lanza para configurar el servidor en el cual se guardaran las notas.
+* AboutFragmentContributingTab: Es la clase que llena la información de la vista de contribuciones.
+* AboutFragmentCreditsTab: Es la clase que llena la información de la vista de créditos.
+* AboutFragmentLicenseTab: Es la clase que llena la información de la vista de licencia.
+* AllNotesWidget: Es la clase que muestra todas las notas de un widget.
+* SingleNoteWidget: Es la clase que muestra una nota de un widget.
+* DBStatus: Es la clase que contiene la variables del estado de la base de datos.
+* Item: Es la interfaz que implementa la nota.
+* ItemAdapter: Es el adaptador de las listas de Item.
+* Note: Es la entidad que se utiliza en la aplicación para representar a las notas.
+* SectionItem: Es la clase que contiene el titulo de las entidades.
+* NoteServerSyncHelper: Es la clase que se encarga de sincronizar las notas creadas con el servidor.
+* NoteSQLiteOpenHelper: Es la clase que se encarga de acceder a la base de datos para agregar, modificar y eliminar notas.
+* ICallBack: Es la interfaz que sirve para volver a recargas las notas.
+* NotesClient: Es la clase que se encarga de la comunicación con el servidor para  descargar y subir notas. 
+* NotesClientUtil: Es la clase que se encarga de las validaciones con el servidor.
+* NoteUtil: Es la clase que se encarga de las validación de la sintaxis de los datos introducidos.
 1. Elementos externos: No tiene.
