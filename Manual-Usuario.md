@@ -12,7 +12,7 @@
 * Usuario
 * Contraseña
 
-![Login](https://www.dropbox.com/s/qwqsccdq87xy22g/Screenshot_2016-05-30-13-27-34.png?dl=0)
+![Login](https://github.com/gulostale/CloudPad-V2/blob/master/screens/Screenshot_2016-05-30-13-27-34.png)
 
 Para iniciar sesión y usar la app, requerimos un servidor en linea asi como la clave y contraseña del mismo caso contrario tendremos que crear uno o que alguien nos comparta uno.
 
