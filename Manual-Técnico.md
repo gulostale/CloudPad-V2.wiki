@@ -10,9 +10,10 @@ La aplicación cuenta con las siguientes funcionalidades y módulos:
 * Modulo para almacenar las notas en una base de datos.
 
 La principal funcionalidad de crear una nueva nota y compartirla se describe a continuación:
-* El usuario debe iniciar la aplicación y le aparecerá la pagina para configurar el servidor.
-* El usuario hace click sobre el botón para agregar una nueva nota, o sacudiendo el móvil.
-* El usuario llena el titulo y el contenido de la nota.
+* Iniciar la aplicación, aparecerá la pagina para configurar el servidor.
+* Configurar los datos del servidor, y aparecerá la pagina principal de las notas.
+* Hacer click sobre el botón de agregar una nueva nota, o sacudir el móvil.
+* Llena los campos del título y el contenido de la nota.
 * Se crea la nota nueva y aparece en la pantalla principal de la aplicación.
 * Hacer click a la nota creada.
 * Seleccionar la opción por la que se desea compartir la nota del menú desplegable.
