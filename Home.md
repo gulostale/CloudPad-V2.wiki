@@ -1,4 +1,5 @@
-En está wiki se encontrará:
+En está wiki se encontrarás:
+
 0) Nombre de los integrantes y la lista de las tareas realizadas por c/u.
 
 1) Manual de usuario
